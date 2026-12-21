@@ -199,7 +199,7 @@ namespace obrazki {
     export function koniec() {
         if (przetrwal()) {
             napis("BRAWO!", "")
-            fajerwerki()
+            zwyciestwo.pokaz()
         } else {
             napis("JESZCZE RAZ!", "")
         }

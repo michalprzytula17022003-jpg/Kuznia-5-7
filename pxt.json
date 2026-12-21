@@ -1,6 +1,6 @@
 {
     "name": "kuznia-5-7",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "description": "Kowadłowa Burza – bloczki z obrazkami dla dzieci 5–7 lat",
     "dependencies": {
         "core": "*",
@@ -10,7 +10,8 @@
         "main.blocks",
         "main.ts",
         "README.md",
-        "obrazki.ts"
+        "obrazki.ts",
+        "zwyciestwo.ts"
     ],
     "targetVersions": {
         "target": "2.2.14",
