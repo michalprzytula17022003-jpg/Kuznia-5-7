@@ -1,8 +1,8 @@
 # Kowadłowa Burza | 5–7 lat
 
-Minecraft Education • MakeCode • wersja 2.0.0
+Minecraft Education • MakeCode • wersja 2.1.0
 
-Wersja dla dzieci, które jeszcze nie czytają: bloczki z obrazkami w zakładkach **OBRAZKI** i **ZWYCIĘSTWO**. Kilof buduje arenę, miecz zaczyna grę (prawy przycisk, w powietrze).
+Wersja dla dzieci, które jeszcze nie czytają: bloczki z obrazkami w zakładkach **KUŹNIA** (z kowadłem) i **ZWYCIĘSTWO**. Kilof buduje arenę, miecz zaczyna grę (prawy przycisk, w powietrze).
 
 ## Jak dodać
 
@@ -19,7 +19,9 @@ W MakeCode: **Nowy projekt → Rozszerzenia** i wklej `https://github.com/michal
 ## Pełny kod
 
 ```typescript
-obrazki.narzedzia()
+obrazki.start(function () {
+    obrazki.narzedzia()
+})
 obrazki.gdyKilof(function () {
     obrazki.arena()
 })

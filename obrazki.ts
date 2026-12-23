@@ -1,8 +1,8 @@
-// Kowadłowa Burza 5–7 | 2.0.0 | Minecraft Education
+// Kowadłowa Burza 5–7 | 2.1.0 | Minecraft Education
 /**
- * Obrazki – bloczki z obrazkami dla dzieci 5–7 lat (Kowadłowa Burza)
+ * Kuźnia – bloczki z obrazkami dla dzieci 5–7 lat (Kowadłowa Burza)
  */
-//% color="#E8890C" weight=99 icon="\uf03e" block="Obrazki"
+//% color="#E8890C" weight=99 icon="\uf0e3" block="Kuźnia"
 namespace obrazki {
     // ===== stan gry =====
     const piosenka = "record.pigstep"
@@ -357,6 +357,15 @@ namespace obrazki {
             // W tle, bo inaczej MakeCode trzyma następne słowo w kolejce do końca rundy.
             loops.runInBackground(zrob)
         })
+    }
+
+    /**
+     * Start: to, co tu włożysz, dzieje się od razu po zielonym przycisku
+     */
+    //% block="▶️ start"
+    //% weight=100
+    export function start(handler: () => void) {
+        loops.runInBackground(handler)
     }
 
     /**
